@@ -1,0 +1,58 @@
+[
+    {
+        "name": "Red Dress",
+        "price": 45,
+        "category": "Clothing",
+        "description": "A beautiful red dress",
+        "rating": 4.5
+    },
+    {
+        "name": "Running Shoes",
+        "price": 85,
+        "category": "Shoes",
+        "description": "Comfortable shoes for running",
+        "rating": 4.0
+    },
+    {
+        "name": "Smart Watch",
+        "price": 120,
+        "category": "Accessories",
+        "description": "Track your health and notifications",
+        "rating": 4.8
+    },
+    {
+        "name": "Laptop Sleeve",
+        "price": 20,
+        "category": "Accessories",
+        "description": "Protect your laptop with style",
+        "rating": 4.2
+    },
+    {
+        "name": "Blue Jeans",
+        "price": 40,
+        "category": "Clothing",
+        "description": "Comfortable and trendy blue jeans",
+        "rating": 4.3
+    },
+    {
+        "name": "Coffee Maker",
+        "price": 99,
+        "category": "Home Appliances",
+        "description": "Brew coffee like a barista",
+        "rating": 4.6
+    },
+    {
+        "name": "Blender",
+        "price": 75,
+        "category": "Home Appliances",
+        "description": "Blend smoothies and juices with ease",
+        "rating": 4.4
+    },
+    {
+        "name": "Tennis Racket",
+        "price": 60,
+        "category": "Sports",
+        "description": "High-quality racket for tennis lovers",
+        "rating": 4.7
+    }
+]

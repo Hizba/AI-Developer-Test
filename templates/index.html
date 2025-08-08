@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Product Catalog</h1>
+
+        <!-- Filter Form -->
+        <form action="/" method="get">
+            <label for="category">Category:</label>
+            <input type="text" id="category" name="category" placeholder="Search by category" value="{{ request.args.get('category', '') }}">
+
+            <label for="price">Max Price:</label>
+            <input type="text" id="price" name="price" placeholder="Enter max price" value="{{ request.args.get('price', '') }}">
+
+            <label for="query">Search:</label>
+            <input type="text" id="query" name="query" placeholder="Enter your search query" value="{{ request.args.get('query', '') }}">
+
+            <button type="submit">Search</button>
+        </form>
+
+        <!-- Product List -->
+        <div class="product-list">
+            {% for product in products %}
+                <div class="product">
+                    <h3>{{ product['name'] }}</h3>
+                    <p>Price: ${{ product['price'] }}</p>
+                    <p>Category: {{ product['category'] }}</p>
+                    <p>Description: {{ product['description'] }}</p>
+                    <p>Rating: {{ product['rating'] }}</p>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</body>
+</html>

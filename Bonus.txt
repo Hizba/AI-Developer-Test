@@ -1,0 +1,6 @@
+ChatGPT a dit :
+Token-gated pricing: The app can offer special discounts or product recommendations to users with specific tokens, using AI to suggest the best items.
+
+On-chain user preferences: The app can store user preferences on the blockchain, allowing AI to give more personalized recommendations based on secure data.
+
+Loyalty smart contracts: The app can reward users with tokens for their interactions, using AI to manage rewards and offer personalized deals.
